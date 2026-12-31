@@ -4,8 +4,8 @@ github.com/AdaLogics/go-fuzz-headers v0.0.0-20240806141605-e8a1dd7889d6 h1:He8af
 github.com/AdaLogics/go-fuzz-headers v0.0.0-20240806141605-e8a1dd7889d6/go.mod h1:8o94RPi1/7XTJvwPpRSzSUedZrtlirdB3r9Z20bi2f8=
 github.com/AtomiCloud/diene.go-api-engine v1.0.1 h1:w6HXA3Ufp8EXs0hXp78tIyYoC3we1asswZMzV2PMhsg=
 github.com/AtomiCloud/diene.go-api-engine v1.0.1/go.mod h1:cVsXj/zpO/GiA5NJH3Qu9IcwH3wC5WZZkNPwXD8QBGQ=
-github.com/AtomiCloud/diene.go-auth-engine v1.0.1 h1:co9ywu2xWfbZLPB60C0WfTxGIFaCKHVzNt2+HeqRlh4=
-github.com/AtomiCloud/diene.go-auth-engine v1.0.1/go.mod h1:jm/55OUu3gylRTrVZ5ihMJ/5QF9OEkfuzeOuwE1jACc=
+github.com/AtomiCloud/diene.go-auth-engine v1.1.0 h1:l36YjdPiEk3BFBrNEwlPlIjyNzKsmM+BE61nBCIbQgw=
+github.com/AtomiCloud/diene.go-auth-engine v1.1.0/go.mod h1:jm/55OUu3gylRTrVZ5ihMJ/5QF9OEkfuzeOuwE1jACc=
 github.com/AtomiCloud/diene.go-config v1.0.0 h1:WH7mShGHQO2wnzxY33oHXdT1iAaYzspwQwkNwWMm26U=
 github.com/AtomiCloud/diene.go-config v1.0.0/go.mod h1:HpL2I+1vOVSPF3jBnub6nTx8iD5YB5xlENAvcdft3sg=
 github.com/AtomiCloud/diene.go-core-utils v1.0.0 h1:GB8CsMwkD3jFa6WHgjK0GETEpK2cGVCAh9be+Vf6wYs=

@@ -51,7 +51,7 @@ require (
 require (
 	dario.cat/mergo v1.0.2 // indirect
 	github.com/AtomiCloud/diene.go-api-engine v1.0.1
-	github.com/AtomiCloud/diene.go-auth-engine v1.0.1
+	github.com/AtomiCloud/diene.go-auth-engine v1.1.0
 	github.com/AtomiCloud/diene.go-config v1.0.0
 	github.com/AtomiCloud/diene.go-core-utils v1.0.0
 	github.com/AtomiCloud/diene.go-errors-problems v1.0.0
